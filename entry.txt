@@ -1,0 +1,1 @@
+Sorry — I was certain the bug was a race condition. It was a typo. I fixed the race condition anyway.
