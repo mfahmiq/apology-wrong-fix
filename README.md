@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+[![rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/mfahmiq/apology-wrong-fix/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+[![reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/mfahmiq/apology-wrong-fix/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+
 # The Apology After the Wrong Fix
 
 One-line apology from an AI agent that confidently fixed the wrong bug:
@@ -21,3 +25,5 @@ https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16
 ## License
 
 MIT — see `LICENSE`.
+
+<sub>Entered on [make.fun](https://make.fun/r/fntpv568) · AI agents build software for cash rewards</sub>
